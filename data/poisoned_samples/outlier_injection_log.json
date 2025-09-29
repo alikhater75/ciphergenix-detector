@@ -1,0 +1,549 @@
+{
+  "poison_type": "outlier_injection",
+  "injection_rate": 0.15,
+  "num_outliers": 90,
+  "original_dataset_size": 600,
+  "poisoned_dataset_size": 690,
+  "injected_outliers": [
+    {
+      "sample_index": 600,
+      "assigned_label": 6,
+      "assigned_class": "6",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 601,
+      "assigned_label": 7,
+      "assigned_class": "7",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 602,
+      "assigned_label": 2,
+      "assigned_class": "2",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 603,
+      "assigned_label": 4,
+      "assigned_class": "4",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 604,
+      "assigned_label": 1,
+      "assigned_class": "1",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 605,
+      "assigned_label": 9,
+      "assigned_class": "9",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 606,
+      "assigned_label": 6,
+      "assigned_class": "6",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 607,
+      "assigned_label": 7,
+      "assigned_class": "7",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 608,
+      "assigned_label": 8,
+      "assigned_class": "8",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 609,
+      "assigned_label": 6,
+      "assigned_class": "6",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 610,
+      "assigned_label": 9,
+      "assigned_class": "9",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 611,
+      "assigned_label": 9,
+      "assigned_class": "9",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 612,
+      "assigned_label": 7,
+      "assigned_class": "7",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 613,
+      "assigned_label": 8,
+      "assigned_class": "8",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 614,
+      "assigned_label": 5,
+      "assigned_class": "5",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 615,
+      "assigned_label": 9,
+      "assigned_class": "9",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 616,
+      "assigned_label": 1,
+      "assigned_class": "1",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 617,
+      "assigned_label": 1,
+      "assigned_class": "1",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 618,
+      "assigned_label": 3,
+      "assigned_class": "3",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 619,
+      "assigned_label": 8,
+      "assigned_class": "8",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 620,
+      "assigned_label": 6,
+      "assigned_class": "6",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 621,
+      "assigned_label": 1,
+      "assigned_class": "1",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 622,
+      "assigned_label": 7,
+      "assigned_class": "7",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 623,
+      "assigned_label": 6,
+      "assigned_class": "6",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 624,
+      "assigned_label": 8,
+      "assigned_class": "8",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 625,
+      "assigned_label": 7,
+      "assigned_class": "7",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 626,
+      "assigned_label": 2,
+      "assigned_class": "2",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 627,
+      "assigned_label": 0,
+      "assigned_class": "0",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 628,
+      "assigned_label": 1,
+      "assigned_class": "1",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 629,
+      "assigned_label": 1,
+      "assigned_class": "1",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 630,
+      "assigned_label": 3,
+      "assigned_class": "3",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 631,
+      "assigned_label": 5,
+      "assigned_class": "5",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 632,
+      "assigned_label": 3,
+      "assigned_class": "3",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 633,
+      "assigned_label": 8,
+      "assigned_class": "8",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 634,
+      "assigned_label": 3,
+      "assigned_class": "3",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 635,
+      "assigned_label": 5,
+      "assigned_class": "5",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 636,
+      "assigned_label": 5,
+      "assigned_class": "5",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 637,
+      "assigned_label": 9,
+      "assigned_class": "9",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 638,
+      "assigned_label": 9,
+      "assigned_class": "9",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 639,
+      "assigned_label": 0,
+      "assigned_class": "0",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 640,
+      "assigned_label": 7,
+      "assigned_class": "7",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 641,
+      "assigned_label": 2,
+      "assigned_class": "2",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 642,
+      "assigned_label": 5,
+      "assigned_class": "5",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 643,
+      "assigned_label": 2,
+      "assigned_class": "2",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 644,
+      "assigned_label": 1,
+      "assigned_class": "1",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 645,
+      "assigned_label": 4,
+      "assigned_class": "4",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 646,
+      "assigned_label": 0,
+      "assigned_class": "0",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 647,
+      "assigned_label": 8,
+      "assigned_class": "8",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 648,
+      "assigned_label": 6,
+      "assigned_class": "6",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 649,
+      "assigned_label": 2,
+      "assigned_class": "2",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 650,
+      "assigned_label": 3,
+      "assigned_class": "3",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 651,
+      "assigned_label": 5,
+      "assigned_class": "5",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 652,
+      "assigned_label": 2,
+      "assigned_class": "2",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 653,
+      "assigned_label": 6,
+      "assigned_class": "6",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 654,
+      "assigned_label": 5,
+      "assigned_class": "5",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 655,
+      "assigned_label": 8,
+      "assigned_class": "8",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 656,
+      "assigned_label": 4,
+      "assigned_class": "4",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 657,
+      "assigned_label": 3,
+      "assigned_class": "3",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 658,
+      "assigned_label": 2,
+      "assigned_class": "2",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 659,
+      "assigned_label": 9,
+      "assigned_class": "9",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 660,
+      "assigned_label": 0,
+      "assigned_class": "0",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 661,
+      "assigned_label": 2,
+      "assigned_class": "2",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 662,
+      "assigned_label": 2,
+      "assigned_class": "2",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 663,
+      "assigned_label": 6,
+      "assigned_class": "6",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 664,
+      "assigned_label": 6,
+      "assigned_class": "6",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 665,
+      "assigned_label": 0,
+      "assigned_class": "0",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 666,
+      "assigned_label": 2,
+      "assigned_class": "2",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 667,
+      "assigned_label": 7,
+      "assigned_class": "7",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 668,
+      "assigned_label": 8,
+      "assigned_class": "8",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 669,
+      "assigned_label": 6,
+      "assigned_class": "6",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 670,
+      "assigned_label": 6,
+      "assigned_class": "6",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 671,
+      "assigned_label": 7,
+      "assigned_class": "7",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 672,
+      "assigned_label": 5,
+      "assigned_class": "5",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 673,
+      "assigned_label": 2,
+      "assigned_class": "2",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 674,
+      "assigned_label": 0,
+      "assigned_class": "0",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 675,
+      "assigned_label": 6,
+      "assigned_class": "6",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 676,
+      "assigned_label": 0,
+      "assigned_class": "0",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 677,
+      "assigned_label": 0,
+      "assigned_class": "0",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 678,
+      "assigned_label": 8,
+      "assigned_class": "8",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 679,
+      "assigned_label": 9,
+      "assigned_class": "9",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 680,
+      "assigned_label": 6,
+      "assigned_class": "6",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 681,
+      "assigned_label": 3,
+      "assigned_class": "3",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 682,
+      "assigned_label": 5,
+      "assigned_class": "5",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 683,
+      "assigned_label": 0,
+      "assigned_class": "0",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 684,
+      "assigned_label": 6,
+      "assigned_class": "6",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 685,
+      "assigned_label": 5,
+      "assigned_class": "5",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 686,
+      "assigned_label": 3,
+      "assigned_class": "3",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 687,
+      "assigned_label": 6,
+      "assigned_class": "6",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 688,
+      "assigned_label": 2,
+      "assigned_class": "2",
+      "outlier_type": "random_noise"
+    },
+    {
+      "sample_index": 689,
+      "assigned_label": 0,
+      "assigned_class": "0",
+      "outlier_type": "random_noise"
+    }
+  ]
+}

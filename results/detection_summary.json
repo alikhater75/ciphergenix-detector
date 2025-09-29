@@ -1,0 +1,56 @@
+{
+  "test_info": {
+    "timestamp": "2025-09-30T02:12:49.924840",
+    "digits_subset_size": 1500,
+    "reference_size": 900,
+    "test_size": 600,
+    "detector_config": {
+      "contamination_threshold": 0.02,
+      "algorithm_weights": {
+        "isolation_forest": 0.25,
+        "distribution_shift": 0.2,
+        "autoencoder": 0.25,
+        "influence_function": 0.15,
+        "zscore_outlier": 0.15
+      }
+    }
+  },
+  "results_summary": {
+    "clean": {
+      "threat_score": 0.28144301821877277,
+      "flagged_samples": 9,
+      "flagged_rate": 0.015,
+      "dataset_size": 600,
+      "total_poisoned": 0,
+      "detected_poisoned": 0,
+      "missed_poisoned": 0,
+      "false_positives": 9,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "label_flip": {
+      "threat_score": 0.5560237502546508,
+      "flagged_samples": 136,
+      "flagged_rate": 0.22666666666666666,
+      "dataset_size": 600,
+      "total_poisoned": 120,
+      "detected_poisoned": 120,
+      "missed_poisoned": 0,
+      "false_positives": 16,
+      "precision": 0.8823529411764706,
+      "recall": 1.0
+    },
+    "outlier_injection": {
+      "threat_score": 0.5249573488837491,
+      "flagged_samples": 73,
+      "flagged_rate": 0.10579710144927536,
+      "dataset_size": 690,
+      "total_poisoned": 90,
+      "detected_poisoned": 73,
+      "missed_poisoned": 17,
+      "false_positives": 0,
+      "precision": 1.0,
+      "recall": 0.8111111111111111
+    }
+  }
+}
